@@ -1,0 +1,6 @@
+# Ver tambien backend/.gitignore y frontend/.gitignore para reglas especificas
+.DS_Store
+*.log
+.env
+.vscode/
+.idea/
